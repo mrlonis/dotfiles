@@ -7,7 +7,7 @@ on:
     branches: ['main']
 
 env:
-  POETRY_VERSION: '2.3.2'
+  POETRY_VERSION: '2.5.3'
   LINT_PATHS: >
     dotfiles
     tests

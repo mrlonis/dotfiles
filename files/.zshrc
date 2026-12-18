@@ -129,6 +129,9 @@ eval "$(pyenv init - zsh)"
 # Pipx / Poetry Setup
 export PATH="$PATH:$HOME/.local/bin"
 
+# libpq Setup
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+
 # Java
 export JAVA_HOME=$(/usr/libexec/java_home)
 export PATH="$JAVA_HOME:$PATH"
