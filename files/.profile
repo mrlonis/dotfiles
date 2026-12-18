@@ -1,4 +1,4 @@
-# shellcheck disable=SC2148
+# shellcheck disable=SC2148,SC2155,SC2139
 # Mac
 defaults write .GlobalPreferences com.apple.mouse.scaling -1
 defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false
@@ -17,6 +17,9 @@ eval "$(pyenv init - zsh)"
 
 # Pipx / Poetry Setup
 export PATH="$PATH:$HOME/.local/bin"
+
+# libpq Setup
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
 # Java
 export JAVA_HOME=$(/usr/libexec/java_home)
