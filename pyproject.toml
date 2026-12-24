@@ -14,7 +14,7 @@ pydantic = { version = "^2.14.1", extras = ["dotenv"] }
 flake8 = "^7.3.0"
 greenlet = "^3.5.4"
 mypy = "^2.3.0"
-pylint = "^4.0.6"
+pylint = "^4.2.1"
 pylint-junit = "^0.3.5"
 pytest = "^9.1.1"
 pytest-cov = "^7.1.0"
